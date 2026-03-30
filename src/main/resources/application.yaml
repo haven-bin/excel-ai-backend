@@ -1,0 +1,17 @@
+spring:
+    application:
+        name: excel-ai-backend
+    servlet:
+        multipart:
+            max-file-size: 50MB
+            max-request-size: 50MB
+
+server:
+    port: 8080
+    servlet:
+        context-path: /
+
+logging:
+    level:
+        root: INFO
+        com.excel.ai: DEBUG
